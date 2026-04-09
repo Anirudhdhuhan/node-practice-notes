@@ -1,0 +1,3 @@
+npm i nodemon // to install nodemon
+node Server.js // used to run server.js file normally
+nodemon Server.js // used to run server.js file through nodemon so changes appear directly without re running

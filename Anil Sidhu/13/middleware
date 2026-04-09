@@ -1,0 +1,2 @@
+app.use middleware saare routes joh bhi hamne us file pr bana rakhe hain uspe apply hote hain
+it is application level middleware (app.use)

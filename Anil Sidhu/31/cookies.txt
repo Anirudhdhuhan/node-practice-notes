@@ -1,0 +1,3 @@
+Cookies are small pieces of data that a server sends to the client(browser)
+
+Which the browser stores and sends back to the server with each subsequent request

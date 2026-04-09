@@ -1,0 +1,5 @@
+to connect to cloud database --> mongosh "mongodb+srv://dummy-user:F2UXybhNYiaOcrnc@cluster1.fvn4w6g.mongodb.net/"
+
+mongodb and mongoose these are 2 npm packages out of which any one is to be installed so that we can establish a connection between mongodb and node
+
+npm i mongodb

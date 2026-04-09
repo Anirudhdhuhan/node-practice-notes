@@ -1,0 +1,94 @@
+=============================
+📒 MONGODB NOTES (BEGINNER)
+=============================
+
+1) USE / CREATE DATABASE
+------------------------
+use myDatabase
+
+- Switches to an existing database named "myDatabase".
+- If it doesn’t exist, MongoDB will create it automatically when you insert data.
+
+
+2) SHOW COLLECTIONS
+-------------------
+show collections
+
+- Displays all collections (like tables in SQL) in the current database.
+
+
+3) CREATE A COLLECTION
+----------------------
+db.createCollection("department")
+
+- Creates a new collection named "department".
+- Optional: MongoDB creates collections automatically when you first insert data.
+
+
+4) INSERT ONE DOCUMENT
+----------------------
+db.department.insertOne({
+  name: "Anirudh",
+  age: 17,
+  email: "anirudh.duhoon@gmail.com"
+})
+
+- Adds one document (record) to the "department" collection.
+
+
+5) FIND (READ) DOCUMENTS
+------------------------
+db.department.find()
+
+- Shows all documents in the "department" collection.
+- Works like SELECT * FROM department in SQL.
+
+
+6) UPDATE ONE DOCUMENT
+----------------------
+db.department.updateOne(
+  { name: "Anirudh" },
+  { $set: { age: 15 } }
+)
+
+- Finds the first document where name = "Anirudh"
+  and updates its age to 15.
+- $set ensures only that field is updated.
+
+
+7) DROP COLLECTION
+------------------
+db.department.drop()
+
+- Deletes the entire "department" collection and all its data.
+
+
+8) DROP DATABASE
+----------------
+db.dropDatabase()
+
+- Deletes the entire current database including all its collections.
+
+
+EXTRA COMMANDS
+--------------
+Check Current Database:
+db
+
+Insert Multiple Documents:
+db.department.insertMany([
+  { name: "Aman", age: 22 },
+  { name: "Riya", age: 19 }
+])
+
+Delete One Document:
+db.department.deleteOne({ name: "Aman" })
+
+
+QUICK TERMINOLOGY
+-----------------
+Database  -> Like a folder that contains collections.
+Collection -> Like a table in SQL, stores related documents.
+Document  -> A single record in JSON format (key-value pairs).
+
+=============================

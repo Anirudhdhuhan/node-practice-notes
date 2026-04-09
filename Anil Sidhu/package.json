@@ -1,0 +1,21 @@
+{
+  "name": "anil-sidhu",
+  "version": "1.0.0",
+  "description": "node js tutorials",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon"
+  },
+  "author": "Anirudh",
+  "license": "ISC",
+  "dependencies": {
+    "ejs": "^3.1.10",
+    "express": "^5.1.0",
+    "express-session": "^1.18.2",
+    "mongodb": "^6.20.0",
+    "morgan": "^1.10.1",
+    "nodemon": "^3.1.10"
+  }
+}

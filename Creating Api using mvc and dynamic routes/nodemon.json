@@ -1,0 +1,4 @@
+{
+    "ext": "ts, html, css, json",
+    "exec" : "ts-node ./src/index.ts"
+}

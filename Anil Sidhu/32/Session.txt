@@ -1,0 +1,4 @@
+Q) What are Session?
+Ans) These are also used to store the data but session store the data on server(data stored on server side) so that's why it is more secure, while cookies used to store data on browser(data stored on client side)
+
+we need to install 'npm i express-session' on vscode to use session

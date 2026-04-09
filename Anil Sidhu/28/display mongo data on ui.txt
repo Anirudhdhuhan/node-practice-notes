@@ -1,0 +1,3 @@
+display mongodb data on UI using node and ejs
+with .then() which is recomended for production
+

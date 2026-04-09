@@ -1,0 +1,52 @@
+A database is a structured collection of data that is stored and organized in a way that makes it easy to retrieve, manage and update.
+
+
+Types of databases:-
+
+  Relational Databases (RDBMS) (Oracle, MySQL, SQL server) (inme data row and column ki form me hota hai jisme rows and columns hote hain)
+  NoSQL Databases(MongoDB)
+  NewSQL Databases
+  Time Series Databases
+  Object-Oriented Databases
+  Graph Databases
+  Hierarchical Databases
+
+  Relational and NoSQL databases are mostly used among these all.
+
+
+  MongoDB
+
+  It is a NoSQL database, it stores data in a flexible(no table format due to which it is fast and also compatible with node .js)
+  JSON-like format called BSON (Binary JSON).
+
+
+               SQL     vs     MongoDB
+
+               tables         collections
+               rows           documents(BSON)
+               columns        fields
+
+
+Structure of mongodb 
+
+               Database (spectacular_mart)
+ ├── Collection: products
+ │     ├── Document 1: { name: "iPhone 15", price: 80000, stock: 15 }
+ │     └── Document 2: { name: "Samsung S23", price: 75000, stock: 10 }
+ │
+ ├── Collection: customers
+ │     ├── Document 1: { name: "Anirudh", email: "anirudh@gmail.com" }
+ │     └── Document 2: { name: "Rahul", email: "rahul@gmail.com" }
+ │
+ └── Collection: orders
+       ├── Document 1: { orderId: 101, product: "iPhone 15", quantity: 1 }
+       └── Document 2: { orderId: 102, product: "Samsung S23", quantity: 2 }
+
+       mongoDB chalane k liye mongodb/mongodb compass , mongosh
+
+
+show databases // yaha inventory database ka naam hai aur item uske andar rakhe collection ka
+use databasename (in plce of databasename enter its name)
+db.items.find // iska matlab hai ki items collection(jiska naam yaha items hai) k andar k saare documents mujhe dedo
+db.items.insertOne({name: "Javascript"}) // is command se ek naya document ban jaaega jime ye {name: "Javascript"} data hoga
+

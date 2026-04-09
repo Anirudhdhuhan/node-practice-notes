@@ -1,0 +1,10 @@
+with Node.js mostly mvc architecture is used
+
+MVC architecture:- Model View and Controller(Routes are inside Controllers)
+
+
+Model me saara data waala kaam hota hai ya database waala kaam hota hai ya logic waala saara kaam yaha hota hai (chahe database se koi data nikaalna ho ya, kuch data k upar logic lagaana hai , data ko modify karna hai ya static data rakhna hai)
+
+View k andar joh user ko display hota hai jaise html waali file hai ya node me ejs waali file hain ye sab view me aati hain
+
+Controller model aur view dono ko connect karta hai hai , ye pehele route se req. lega aur check karega us req. ka kya karna hai , us req. ko konse model pe bhejna hai konsa view use display karwaana hai

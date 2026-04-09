@@ -1,0 +1,3 @@
+//  to use the route middleware put the name of the function in the second parameter of app.get()
+//  like we can say app.get("/route", callback function) 
+//  we can write this as --> app.get("/route",function name ,callback function)

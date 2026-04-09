@@ -1,0 +1,7 @@
+ejs allows us to merge the data from node.js into html file to show the data stored in the backend to webpage
+
+EJS = Embedded JavaScript
+
+npm i ejs
+
+it is the structure of ejs that in the structure of project it searches for the view folder because acc. to it, its files are in the views folder
